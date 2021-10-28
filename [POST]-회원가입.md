@@ -1,10 +1,6 @@
 | 메소드 | 경로     | 짧은 설명                                                    |
 | ------ | -------- | ------------------------------------------------------------ |
-| POST    | /users/signup | 사용자가 입력한 정보로 회원가입을 진행합니다. |
-
-## 뷰 캡쳐
-
-<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/38a4f1a651069bf93abf0d5a174b6cbb195648ae/public/img/wiki/signup_post.svg" width="50%">
+| POST    | /user/signup | 사용자가 입력한 정보로 회원가입을 진행합니다. |
 
 ## 요청 헤더
 
@@ -16,16 +12,14 @@ Content-Type: application/json
 | key      | 설명                                                         | 타입    |
 | -------- | ------------------------------------------------------------ | ------- |
 | email | 사용자 이메일 | String    |
-| password    | 사용자 비밀번호                                                  | String  |
-| passwordConfirm | 사용자 비밀번호 확인                                              | String |
-| userName | 사용자 이름                                              | String |
+| name    | 사용자 이름 | String  |
+| password | 사용자 비밀번호                                              | String |
 
 ```json
 {
-    "email": "hongildong@gmail.com",
-    "password": "1234",
-    "passwordConfirm": "1234",
-    "userName": "홍길동"
+    "email": "kimwy1997@gmail.cm",
+    "name": "우영",
+    "password": 123456
 }
 ```
 ## 응답 바디
@@ -36,10 +30,12 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "message": "회원가입성공",
+    "message": "회원 가입 성공",
     "data": {
-        "email": "hongildong@gmail.com",
-        "userName": "홍길동"
+        "id": 4,
+        "name": "우영",
+        "password": 123456,
+        "email": "kimwy1997@gmail.cm"
     }
 }
 ```
@@ -52,7 +48,7 @@ Content-Type: application/json
 {
     "status": 400,
     "success": false,
-    "message": "필요한 값이 없습니다."
+    "message": "필요한 값이 없습니다"
 }
 ```
 
@@ -62,7 +58,7 @@ Content-Type: application/json
 {
     "status": 400,
     "success": false,
-    "message": "이미 존재하는 이메일 입니다."
+    "message": "이미 사용중인 이메일입니다."
 }
 ```
 
