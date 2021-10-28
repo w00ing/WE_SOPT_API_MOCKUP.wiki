@@ -26,7 +26,9 @@ Content-Type: application/json
         "name": "김우영",
         "email": "kimwy1997@gmail.com"
     }
-}```
+}
+
+```
 
 ### 실패
 
