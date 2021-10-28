@@ -17,7 +17,7 @@ Content-Type: application/json
 
 ```json
 {
-    "email": "kimwy1997@gmail.cm",
+    "email": "kimwy1997@gmail.com",
     "name": "우영",
     "password": 123456
 }
@@ -35,7 +35,7 @@ Content-Type: application/json
         "id": 4,
         "name": "우영",
         "password": 123456,
-        "email": "kimwy1997@gmail.cm"
+        "email": "kimwy1997@gmail.com"
     }
 }
 ```
