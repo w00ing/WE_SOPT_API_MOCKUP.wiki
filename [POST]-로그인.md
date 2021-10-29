@@ -20,6 +20,13 @@ Content-Type: application/json
     "password": "123456"
 }
 ```
+
+```json
+{
+    "email": "jhr@gmail.com",
+    "password": "qwerty"
+}
+```
 ## 응답 바디
 
 ### 성공
