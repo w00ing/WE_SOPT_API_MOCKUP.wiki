@@ -34,7 +34,6 @@ Content-Type: application/json
     "data": {
         "id": 4,
         "name": "우영",
-        "password": 123456,
         "email": "kimwy1997@gmail.com"
     }
 }
